@@ -80,6 +80,7 @@ You can click the Preview link to take a look at your changes.
 ## Recent Posts🐧
 
 <!--[START POSTS LIST]-->
+- ![](img/note.png) [今月の生け花のまとめ（2026年11月）](https://note.com/kinkinbeer135ml/n/n651caa271a2a)
 - ![](img/note.png) [今月食ったサバ缶のまとめ（2026年11月）](https://note.com/kinkinbeer135ml/n/n80a14ff40af6)
 - ![](img/note.png) [今月食ったサバ缶のまとめ（2026年10月）](https://note.com/kinkinbeer135ml/n/n8ec8f60cf3af)
 - ![](img/note.png) [今月食ったサバ缶のまとめ（2026年9月）](https://note.com/kinkinbeer135ml/n/nf4b419b0f2f7)
@@ -89,7 +90,6 @@ You can click the Preview link to take a look at your changes.
 - ![](img/note.png) [今月食ったサバ缶のまとめ（2026年6月）](https://note.com/kinkinbeer135ml/n/n6b22afafd077)
 - ![](img/note.png) [MemosでIssueとか作業ログを貯めている](https://note.com/kinkinbeer135ml/n/nf2051eb69968)
 - ![](img/note.png) [エンティティを色々設計しているのだが自分が何をやっているのか分からなくなってきた](https://note.com/kinkinbeer135ml/n/n772eddb3ab21)
-- ![](img/note.png) [今月食ったサバ缶のまとめ（2026年5月）](https://note.com/kinkinbeer135ml/n/nc493d220f877)
 - ![](img/endorphinbath.png) [今年食ったサバ缶のまとめ（2025年版：後編）](https://www.endorphinbath.com/mackerel-packed-can-2025-2nd/)
 - ![](img/endorphinbath.png) [今年食ったサバ缶のまとめ（2025年版：前編）](https://www.endorphinbath.com/mackerel-packed-can-2025-1st/)
 - ![](img/endorphinbath.png) [【原神】シュヴァルマラン映影ランド雑記](https://www.endorphinbath.com/genshin-chevalmarin-film-notes-land/)
